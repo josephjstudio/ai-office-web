@@ -8,6 +8,6 @@
  * 공유 키(RELAY_SHARED_KEY)·API 키·이메일 목록은 서버(Render 환경변수)에만 둔다.
  */
 window.AI_OFFICE_CONFIG = {
-  GOOGLE_CLIENT_ID: "",
-  RELAY_URL: ""
+  GOOGLE_CLIENT_ID: "672314641872-4k58qdg1u0394u0cfg3sk7dqv9u7ffil.apps.googleusercontent.com",
+  RELAY_URL: "https://ai-office-relay-ylno.onrender.com"
 };
